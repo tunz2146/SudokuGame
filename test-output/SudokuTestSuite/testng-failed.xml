@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [SudokuTestSuite]" verbose="2">
+  <test thread-count="5" name="Unit Tests - Data(failed)" verbose="2">
+    <classes>
+      <class name="com.sudoku.SudokuDataTest">
+        <methods>
+          <include name="testDienSo_CellNotEmpty"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- com.sudoku.SudokuDataTest -->
+    </classes>
+  </test> <!-- Unit Tests - Data(failed) -->
+  <test thread-count="5" name="Unit Tests - Game(failed)" verbose="2">
+    <classes>
+      <class name="com.sudoku.SudokuGameTest">
+        <methods>
+          <include name="testDienSo_CellNotEmpty"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- com.sudoku.SudokuGameTest -->
+    </classes>
+  </test> <!-- Unit Tests - Game(failed) -->
+</suite> <!-- Failed suite [SudokuTestSuite] -->
