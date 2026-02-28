@@ -21,10 +21,14 @@ public class SudokuGame {
     // Trả về: 0=thành công, 1=trùng hàng, 2=trùng cột,
     //         3=trùng khối, 4=ô đã có số
     public int dienSo(int row, int col) {
-        if (validator.trungHang(selectedNum, row)) return 1;
-        if (validator.trungCot(selectedNum, col)) return 2;
-        if (validator.trungKhoi(selectedNum, row, col)) return 3;
+        // Kiểm tra ô đã có số TRƯỚC TIÊN
         if (data.getCell(row, col) != 0) return 4;
+        
+        // Sau đó mới kiểm tra trùng
+        if (validator.trungHang(selectedNum, row)) return 1;
+        if (validator.trungCot(selectedNum, col))  return 2;
+        if (validator.trungKhoi(selectedNum, row, col)) return 3;
+        
         data.setCell(row, col, selectedNum);
         moveHistory.push(new int[]{row, col});
         moveCount++;
