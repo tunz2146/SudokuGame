@@ -17,17 +17,16 @@
   <dependencies>
     <!-- TestNG Framework -->
     <dependency>
-      <groupId>org.testng</groupId>
-      <artifactId>testng</artifactId>
-      <version>7.8.0</version>
-      <scope>test</scope>
-    </dependency>
+    <groupId>org.testng</groupId>
+    <artifactId>testng</artifactId>
+    <version>7.9.0</version>
+    <scope>test</scope>
+</dependency>
     <!-- Selenium WebDriver (cho Phần B) -->
     <dependency>
       <groupId>org.seleniumhq.selenium</groupId>
       <artifactId>selenium-java</artifactId>
-      <version>4.16.1</version>
-    </dependency>
+      <version>4.20.0</version> </dependency>
     <!-- WebDriverManager (tự tải driver) -->
     <dependency>
       <groupId>io.github.bonigarcia</groupId>

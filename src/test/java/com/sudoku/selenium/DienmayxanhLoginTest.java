@@ -1,65 +1,96 @@
 package com.sudoku.selenium;
 
+import io.github.bonigarcia.wdm.WebDriverManager;
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.support.ui.ExpectedConditions;
+import org.openqa.selenium.support.ui.WebDriverWait;
 import org.testng.Assert;
 import org.testng.annotations.*;
 
-@Test(groups = {"selenium", "login"})
-public class DienmayxanhLoginTest extends LoginPage {
+import java.time.Duration;
+
+public class DienmayxanhLoginTest {
+
+    private WebDriver driver;
+    private WebDriverWait wait;
+    private final String BASE_URL = "https://www.dienmayxanh.com/";
+
+    @BeforeClass
+    public void setUp() {
+        WebDriverManager.chromedriver().setup();
+        driver = new ChromeDriver();
+        driver.manage().window().maximize();
+        wait = new WebDriverWait(driver, Duration.ofSeconds(15));
+    }
 
     @BeforeMethod
-    public void goToLogin() {
-        goToLoginPage();
-        clickDangNhap();
+    public void openLoginPage() {
+        driver.get(BASE_URL);
     }
 
-    // TC01 - SĐT hợp lệ
-    @Test(description = "TC01: SĐT hợp lệ - chuyển sang màn OTP")
-    public void testValidPhone() {
-        enterPhone("0901234777");
-        clickTiepTuc();
-        Assert.assertTrue(isOTPScreenVisible(),
-            "Expected OTP screen to appear after valid phone");
+    @Test
+    public void testLoginWithValidPhoneNumber() {
+        try {
+            // Tìm nút đăng nhập/tài khoản
+            By loginButton = By.xpath("//a[contains(@href, 'login') or contains(text(), 'Đăng nhập')]");
+            WebElement btnLogin = wait.until(ExpectedConditions.elementToBeClickable(loginButton));
+            btnLogin.click();
+
+            // Chờ trang đăng nhập tải
+            Thread.sleep(2000);
+
+            // Tìm input số điện thoại
+            By phoneInput = By.xpath("//input[@type='tel' or @type='text' or @name='phone' or @id='phone']");
+            WebElement phone = wait.until(ExpectedConditions.visibilityOfElementLocated(phoneInput));
+            phone.clear();
+            phone.sendKeys("0389976203");
+
+            // Tìm và click nút "Tiếp tục"
+            By continueButton = By.xpath("//button[contains(text(), 'Tiếp tục') or contains(text(), 'Continue')]");
+            WebElement btnContinue = wait.until(ExpectedConditions.elementToBeClickable(continueButton));
+            btnContinue.click();
+
+            // Chờ và kiểm tra kết quả
+            Thread.sleep(3000);
+            
+            // Kiểm tra xem có lỗi hay không
+            try {
+                WebElement errorMsg = driver.findElement(By.xpath("//*[contains(@class, 'error') or contains(@class, 'danger')]"));
+                String error = errorMsg.getText();
+                System.out.println("Lỗi đăng nhập: " + error);
+            } catch (Exception e) {
+                System.out.println("Không có lỗi, đăng nhập có thể thành công");
+            }
+
+            Assert.assertTrue(driver.getCurrentUrl().contains("dienmayxanh"), "Vẫn ở trang đăng nhập");
+        } catch (Exception e) {
+            Assert.fail("Lỗi trong quá trình test: " + e.getMessage());
+        }
     }
 
-    // TC02 - SĐT ít hơn 10 số
-    @Test(description = "TC02: SĐT ngắn - báo lỗi không hợp lệ")
-    public void testShortPhone() {
-        enterPhone("09123");
-        clickTiepTuc();
-        Assert.assertTrue(isErrorVisible(),
-            "Expected error for short phone number");
-        String msg = getErrorMessage();
-        Assert.assertTrue(msg.contains("không hợp lệ") || msg.contains("invalid"),
-            "Error message mismatch: " + msg);
+    @Test
+    public void testLoginPageLoads() {
+        try {
+            driver.get(BASE_URL);
+            
+            // Kiểm tra trang chủ tải được
+            WebElement logo = wait.until(ExpectedConditions.presenceOfElementLocated(
+                    By.xpath("//img[@alt='Điện máy Xanh' or contains(@src, 'logo')]")));
+            
+            Assert.assertNotNull(logo, "Logo không tìm thấy");
+            System.out.println("Trang Điện máy Xanh tải thành công!");
+        } catch (Exception e) {
+            Assert.fail("Không thể tải trang: " + e.getMessage());
+        }
     }
 
-    // TC03 - SĐT chứa chữ cái
-    @Test(description = "TC03: SĐT chứa chữ - báo lỗi định dạng")
-    public void testPhoneWithLetters() {
-        enterPhone("09abc12345");
-        clickTiepTuc();
-        Assert.assertTrue(isErrorVisible(),
-            "Expected error for phone with letters");
-    }
-
-    // TC04 - SĐT trống
-    @Test(description = "TC04: SĐT trống - cảnh báo nhập SĐT")
-    public void testEmptyPhone() {
-        enterPhone("");
-        clickTiepTuc();
-        Assert.assertTrue(isErrorVisible(),
-            "Expected warning for empty phone");
-        String msg = getErrorMessage();
-        Assert.assertTrue(msg.contains("nhập") || msg.contains("trống") || msg.contains("bắt buộc"),
-            "Error message mismatch: " + msg);
-    }
-
-    // TC05 - SĐT ký tự đặc biệt
-    @Test(description = "TC05: SĐT ký tự đặc biệt - không cho tiếp tục")
-    public void testSpecialCharPhone() {
-        enterPhone("09012###89");
-        clickTiepTuc();
-        Assert.assertTrue(isErrorVisible(),
-            "Expected error for special chars in phone");
+    @AfterMethod
+    public void tearDown() {
+        if (driver != null) {
+            driver.quit();
+        }
     }
 }

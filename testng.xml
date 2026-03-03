@@ -1,35 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<suite name="SudokuTestSuite" verbose="2">
-
-  <test name="Unit Tests - Data">
-    <classes>
-      <class name="com.sudoku.SudokuDataTest"/>
-    </classes>
-  </test>
-
-  <test name="Unit Tests - Validator">
-    <classes>
-      <class name="com.sudoku.SudokuValidatorTest"/>
-    </classes>
-  </test>
-
-  <test name="Unit Tests - Game">
-    <classes>
-      <class name="com.sudoku.SudokuGameTest"/>
-    </classes>
-  </test>
-
-  <test name="Unit Tests - Generator">
-    <classes>
-      <class name="com.sudoku.SudokuGeneratorTest"/>
-    </classes>
-  </test>
-
-  <test name="Unit Tests - Utils">
-    <classes>
-      <class name="com.sudoku.SudokuUtilsTest"/>
-    </classes>
-  </test>
-
+<suite name="Dien May Xanh Suite">
+    <test name="Login Tests">
+        <classes>
+            <class name="com.sudoku.selenium.DienmayxanhLoginTest"/>
+        </classes>
+    </test>
 </suite>

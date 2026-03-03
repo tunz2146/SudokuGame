@@ -5,14 +5,10 @@
     <classes>
       <class name="com.sudoku.selenium.DienmayxanhLoginTest">
         <methods>
-          <include name="testEmptyPhone"/>
-          <include name="testValidPhone"/>
-          <include name="testSpecialCharPhone"/>
-          <include name="goToLogin"/>
+          <include name="testLoginDienMayXanh"/>
           <include name="setUpDriver"/>
-          <include name="testShortPhone"/>
           <include name="tearDown"/>
-          <include name="testPhoneWithLetters"/>
+          <include name="setup"/>
         </methods>
       </class> <!-- com.sudoku.selenium.DienmayxanhLoginTest -->
     </classes>

@@ -1,399 +1,265 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="5" passed="0" failed="0" skipped="5">
+<testng-results ignored="0" total="23" passed="23" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-02-28T23:47:02 ICT" name="Default suite" finished-at="2026-02-28T23:47:24 ICT" duration-ms="21405">
+  <suite started-at="2026-03-03T12:01:15 ICT" name="SudokuTestSuite" finished-at="2026-03-03T12:01:15 ICT" duration-ms="290">
     <groups>
-      <group name="selenium">
-        <method signature="DienmayxanhLoginTest.testEmptyPhone()[pri:0, instance:com.sudoku.selenium.DienmayxanhLoginTest@7e6f74c]" name="testEmptyPhone" class="com.sudoku.selenium.DienmayxanhLoginTest"/>
-        <method signature="DienmayxanhLoginTest.testPhoneWithLetters()[pri:0, instance:com.sudoku.selenium.DienmayxanhLoginTest@7e6f74c]" name="testPhoneWithLetters" class="com.sudoku.selenium.DienmayxanhLoginTest"/>
-        <method signature="DienmayxanhLoginTest.testShortPhone()[pri:0, instance:com.sudoku.selenium.DienmayxanhLoginTest@7e6f74c]" name="testShortPhone" class="com.sudoku.selenium.DienmayxanhLoginTest"/>
-        <method signature="DienmayxanhLoginTest.testSpecialCharPhone()[pri:0, instance:com.sudoku.selenium.DienmayxanhLoginTest@7e6f74c]" name="testSpecialCharPhone" class="com.sudoku.selenium.DienmayxanhLoginTest"/>
-        <method signature="DienmayxanhLoginTest.testValidPhone()[pri:0, instance:com.sudoku.selenium.DienmayxanhLoginTest@7e6f74c]" name="testValidPhone" class="com.sudoku.selenium.DienmayxanhLoginTest"/>
-      </group> <!-- selenium -->
-      <group name="login">
-        <method signature="DienmayxanhLoginTest.testEmptyPhone()[pri:0, instance:com.sudoku.selenium.DienmayxanhLoginTest@7e6f74c]" name="testEmptyPhone" class="com.sudoku.selenium.DienmayxanhLoginTest"/>
-        <method signature="DienmayxanhLoginTest.testPhoneWithLetters()[pri:0, instance:com.sudoku.selenium.DienmayxanhLoginTest@7e6f74c]" name="testPhoneWithLetters" class="com.sudoku.selenium.DienmayxanhLoginTest"/>
-        <method signature="DienmayxanhLoginTest.testShortPhone()[pri:0, instance:com.sudoku.selenium.DienmayxanhLoginTest@7e6f74c]" name="testShortPhone" class="com.sudoku.selenium.DienmayxanhLoginTest"/>
-        <method signature="DienmayxanhLoginTest.testSpecialCharPhone()[pri:0, instance:com.sudoku.selenium.DienmayxanhLoginTest@7e6f74c]" name="testSpecialCharPhone" class="com.sudoku.selenium.DienmayxanhLoginTest"/>
-        <method signature="DienmayxanhLoginTest.testValidPhone()[pri:0, instance:com.sudoku.selenium.DienmayxanhLoginTest@7e6f74c]" name="testValidPhone" class="com.sudoku.selenium.DienmayxanhLoginTest"/>
-      </group> <!-- login -->
+      <group name="game">
+        <method signature="SudokuDataTest.testChonSo_Invalid()[pri:0, instance:com.sudoku.SudokuDataTest@7f0eb4b4]" name="testChonSo_Invalid" class="com.sudoku.SudokuDataTest"/>
+        <method signature="SudokuDataTest.testChonSo_Valid()[pri:0, instance:com.sudoku.SudokuDataTest@7f0eb4b4]" name="testChonSo_Valid" class="com.sudoku.SudokuDataTest"/>
+        <method signature="SudokuDataTest.testDienSo_CellNotEmpty()[pri:0, instance:com.sudoku.SudokuDataTest@7f0eb4b4]" name="testDienSo_CellNotEmpty" class="com.sudoku.SudokuDataTest"/>
+        <method signature="SudokuDataTest.testDienSo_Success()[pri:0, instance:com.sudoku.SudokuDataTest@7f0eb4b4]" name="testDienSo_Success" class="com.sudoku.SudokuDataTest"/>
+        <method signature="SudokuDataTest.testDienSo_TrungHang()[pri:0, instance:com.sudoku.SudokuDataTest@7f0eb4b4]" name="testDienSo_TrungHang" class="com.sudoku.SudokuDataTest"/>
+        <method signature="SudokuDataTest.testUndo_AfterOneMove()[pri:0, instance:com.sudoku.SudokuDataTest@7f0eb4b4]" name="testUndo_AfterOneMove" class="com.sudoku.SudokuDataTest"/>
+        <method signature="SudokuDataTest.testUndo_EmptyStack()[pri:0, instance:com.sudoku.SudokuDataTest@7f0eb4b4]" name="testUndo_EmptyStack" class="com.sudoku.SudokuDataTest"/>
+        <method signature="SudokuGameTest.testChonSo_Invalid()[pri:0, instance:com.sudoku.SudokuGameTest@7e6f74c]" name="testChonSo_Invalid" class="com.sudoku.SudokuGameTest"/>
+        <method signature="SudokuGameTest.testChonSo_Valid()[pri:0, instance:com.sudoku.SudokuGameTest@7e6f74c]" name="testChonSo_Valid" class="com.sudoku.SudokuGameTest"/>
+        <method signature="SudokuGameTest.testDienSo_CellNotEmpty()[pri:0, instance:com.sudoku.SudokuGameTest@7e6f74c]" name="testDienSo_CellNotEmpty" class="com.sudoku.SudokuGameTest"/>
+        <method signature="SudokuGameTest.testDienSo_Success()[pri:0, instance:com.sudoku.SudokuGameTest@7e6f74c]" name="testDienSo_Success" class="com.sudoku.SudokuGameTest"/>
+        <method signature="SudokuGameTest.testDienSo_TrungHang()[pri:0, instance:com.sudoku.SudokuGameTest@7e6f74c]" name="testDienSo_TrungHang" class="com.sudoku.SudokuGameTest"/>
+        <method signature="SudokuGameTest.testUndo_AfterOneMove()[pri:0, instance:com.sudoku.SudokuGameTest@7e6f74c]" name="testUndo_AfterOneMove" class="com.sudoku.SudokuGameTest"/>
+        <method signature="SudokuGameTest.testUndo_EmptyStack()[pri:0, instance:com.sudoku.SudokuGameTest@7e6f74c]" name="testUndo_EmptyStack" class="com.sudoku.SudokuGameTest"/>
+      </group> <!-- game -->
+      <group name="unit">
+        <method signature="SudokuDataTest.testChonSo_Invalid()[pri:0, instance:com.sudoku.SudokuDataTest@7f0eb4b4]" name="testChonSo_Invalid" class="com.sudoku.SudokuDataTest"/>
+        <method signature="SudokuDataTest.testChonSo_Valid()[pri:0, instance:com.sudoku.SudokuDataTest@7f0eb4b4]" name="testChonSo_Valid" class="com.sudoku.SudokuDataTest"/>
+        <method signature="SudokuDataTest.testDienSo_CellNotEmpty()[pri:0, instance:com.sudoku.SudokuDataTest@7f0eb4b4]" name="testDienSo_CellNotEmpty" class="com.sudoku.SudokuDataTest"/>
+        <method signature="SudokuDataTest.testDienSo_Success()[pri:0, instance:com.sudoku.SudokuDataTest@7f0eb4b4]" name="testDienSo_Success" class="com.sudoku.SudokuDataTest"/>
+        <method signature="SudokuDataTest.testDienSo_TrungHang()[pri:0, instance:com.sudoku.SudokuDataTest@7f0eb4b4]" name="testDienSo_TrungHang" class="com.sudoku.SudokuDataTest"/>
+        <method signature="SudokuDataTest.testUndo_AfterOneMove()[pri:0, instance:com.sudoku.SudokuDataTest@7f0eb4b4]" name="testUndo_AfterOneMove" class="com.sudoku.SudokuDataTest"/>
+        <method signature="SudokuDataTest.testUndo_EmptyStack()[pri:0, instance:com.sudoku.SudokuDataTest@7f0eb4b4]" name="testUndo_EmptyStack" class="com.sudoku.SudokuDataTest"/>
+        <method signature="SudokuGameTest.testChonSo_Invalid()[pri:0, instance:com.sudoku.SudokuGameTest@7e6f74c]" name="testChonSo_Invalid" class="com.sudoku.SudokuGameTest"/>
+        <method signature="SudokuGameTest.testChonSo_Valid()[pri:0, instance:com.sudoku.SudokuGameTest@7e6f74c]" name="testChonSo_Valid" class="com.sudoku.SudokuGameTest"/>
+        <method signature="SudokuGameTest.testDienSo_CellNotEmpty()[pri:0, instance:com.sudoku.SudokuGameTest@7e6f74c]" name="testDienSo_CellNotEmpty" class="com.sudoku.SudokuGameTest"/>
+        <method signature="SudokuGameTest.testDienSo_Success()[pri:0, instance:com.sudoku.SudokuGameTest@7e6f74c]" name="testDienSo_Success" class="com.sudoku.SudokuGameTest"/>
+        <method signature="SudokuGameTest.testDienSo_TrungHang()[pri:0, instance:com.sudoku.SudokuGameTest@7e6f74c]" name="testDienSo_TrungHang" class="com.sudoku.SudokuGameTest"/>
+        <method signature="SudokuGameTest.testUndo_AfterOneMove()[pri:0, instance:com.sudoku.SudokuGameTest@7e6f74c]" name="testUndo_AfterOneMove" class="com.sudoku.SudokuGameTest"/>
+        <method signature="SudokuGameTest.testUndo_EmptyStack()[pri:0, instance:com.sudoku.SudokuGameTest@7e6f74c]" name="testUndo_EmptyStack" class="com.sudoku.SudokuGameTest"/>
+        <method signature="SudokuGeneratorTest.testCountEmpty_FullBoard()[pri:0, instance:com.sudoku.SudokuGeneratorTest@6989da5e]" name="testCountEmpty_FullBoard" class="com.sudoku.SudokuGeneratorTest"/>
+        <method signature="SudokuGeneratorTest.testXoaBot_40()[pri:0, instance:com.sudoku.SudokuGeneratorTest@6989da5e]" name="testXoaBot_40" class="com.sudoku.SudokuGeneratorTest"/>
+        <method signature="SudokuGeneratorTest.testXoaBot_5()[pri:0, instance:com.sudoku.SudokuGeneratorTest@6989da5e]" name="testXoaBot_5" class="com.sudoku.SudokuGeneratorTest"/>
+        <method signature="SudokuUtilsTest.testIsComplete_False()[pri:0, instance:com.sudoku.SudokuUtilsTest@477b4cdf]" name="testIsComplete_False" class="com.sudoku.SudokuUtilsTest"/>
+        <method signature="SudokuUtilsTest.testIsComplete_True()[pri:0, instance:com.sudoku.SudokuUtilsTest@477b4cdf]" name="testIsComplete_True" class="com.sudoku.SudokuUtilsTest"/>
+        <method signature="SudokuUtilsTest.testIsValidCoord_False()[pri:0, instance:com.sudoku.SudokuUtilsTest@477b4cdf]" name="testIsValidCoord_False" class="com.sudoku.SudokuUtilsTest"/>
+        <method signature="SudokuUtilsTest.testIsValidCoord_True()[pri:0, instance:com.sudoku.SudokuUtilsTest@477b4cdf]" name="testIsValidCoord_True" class="com.sudoku.SudokuUtilsTest"/>
+        <method signature="SudokuUtilsTest.testIsValidValue_False()[pri:0, instance:com.sudoku.SudokuUtilsTest@477b4cdf]" name="testIsValidValue_False" class="com.sudoku.SudokuUtilsTest"/>
+        <method signature="SudokuUtilsTest.testIsValidValue_True()[pri:0, instance:com.sudoku.SudokuUtilsTest@477b4cdf]" name="testIsValidValue_True" class="com.sudoku.SudokuUtilsTest"/>
+      </group> <!-- unit -->
+      <group name="utils">
+        <method signature="SudokuUtilsTest.testIsComplete_False()[pri:0, instance:com.sudoku.SudokuUtilsTest@477b4cdf]" name="testIsComplete_False" class="com.sudoku.SudokuUtilsTest"/>
+        <method signature="SudokuUtilsTest.testIsComplete_True()[pri:0, instance:com.sudoku.SudokuUtilsTest@477b4cdf]" name="testIsComplete_True" class="com.sudoku.SudokuUtilsTest"/>
+        <method signature="SudokuUtilsTest.testIsValidCoord_False()[pri:0, instance:com.sudoku.SudokuUtilsTest@477b4cdf]" name="testIsValidCoord_False" class="com.sudoku.SudokuUtilsTest"/>
+        <method signature="SudokuUtilsTest.testIsValidCoord_True()[pri:0, instance:com.sudoku.SudokuUtilsTest@477b4cdf]" name="testIsValidCoord_True" class="com.sudoku.SudokuUtilsTest"/>
+        <method signature="SudokuUtilsTest.testIsValidValue_False()[pri:0, instance:com.sudoku.SudokuUtilsTest@477b4cdf]" name="testIsValidValue_False" class="com.sudoku.SudokuUtilsTest"/>
+        <method signature="SudokuUtilsTest.testIsValidValue_True()[pri:0, instance:com.sudoku.SudokuUtilsTest@477b4cdf]" name="testIsValidValue_True" class="com.sudoku.SudokuUtilsTest"/>
+      </group> <!-- utils -->
+      <group name="generator">
+        <method signature="SudokuGeneratorTest.testCountEmpty_FullBoard()[pri:0, instance:com.sudoku.SudokuGeneratorTest@6989da5e]" name="testCountEmpty_FullBoard" class="com.sudoku.SudokuGeneratorTest"/>
+        <method signature="SudokuGeneratorTest.testXoaBot_40()[pri:0, instance:com.sudoku.SudokuGeneratorTest@6989da5e]" name="testXoaBot_40" class="com.sudoku.SudokuGeneratorTest"/>
+        <method signature="SudokuGeneratorTest.testXoaBot_5()[pri:0, instance:com.sudoku.SudokuGeneratorTest@6989da5e]" name="testXoaBot_5" class="com.sudoku.SudokuGeneratorTest"/>
+      </group> <!-- generator -->
     </groups>
-    <test started-at="2026-02-28T23:47:02 ICT" name="Default test" finished-at="2026-02-28T23:47:24 ICT" duration-ms="21405">
-      <class name="com.sudoku.selenium.DienmayxanhLoginTest">
-        <test-method is-config="true" signature="setUpDriver()[pri:0, instance:com.sudoku.selenium.DienmayxanhLoginTest@7e6f74c]" started-at="2026-02-28T23:47:02 ICT" name="setUpDriver" finished-at="2026-02-28T23:47:06 ICT" duration-ms="4151" status="PASS">
+    <test started-at="2026-03-03T12:01:15 ICT" name="Unit Tests - Data" finished-at="2026-03-03T12:01:15 ICT" duration-ms="131">
+      <class name="com.sudoku.SudokuDataTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.sudoku.SudokuDataTest@7f0eb4b4]" started-at="2026-03-03T12:01:15 ICT" name="setUp" finished-at="2026-03-03T12:01:15 ICT" duration-ms="15" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- setUpDriver -->
-        <test-method is-config="true" signature="goToLogin()[pri:0, instance:com.sudoku.selenium.DienmayxanhLoginTest@7e6f74c]" started-at="2026-02-28T23:47:06 ICT" name="goToLogin" finished-at="2026-02-28T23:47:23 ICT" duration-ms="17190" status="FAIL">
-          <exception class="org.openqa.selenium.TimeoutException">
-            <message>
-              <![CDATA[Expected condition failed: waiting for element to be clickable: By.cssSelector: .header-account a.ico-account (tried for 15 second(s) with 500 milliseconds interval)
-Build info: version: '4.16.1', revision: '9b4c83354e'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.117, chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b..., userDataDir: C:\Users\FPTSHO~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62889}, goog:processID: 12056, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62889/devtoo..., se:cdpVersion: 145.0.7632.117, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: abd25dec3bd1cfa24acfee286b5b9d8a]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.cssSelector: .header-account a.ico-account (tried for 15 second(s) with 500 milliseconds interval)
-Build info: version: '4.16.1', revision: '9b4c83354e'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.117, chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b..., userDataDir: C:\Users\FPTSHO~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62889}, goog:processID: 12056, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62889/devtoo..., se:cdpVersion: 145.0.7632.117, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: abd25dec3bd1cfa24acfee286b5b9d8a
-at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
-at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:229)
-at com.sudoku.selenium.BasePage.click(BasePage.java:28)
-at com.sudoku.selenium.LoginPage.clickDangNhap(LoginPage.java:20)
-at com.sudoku.selenium.DienmayxanhLoginTest.goToLogin(DienmayxanhLoginTest.java:12)
-at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-at java.base/java.lang.reflect.Method.invoke(Method.java:580)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:69)
-at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:390)
-at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:325)
-at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:810)
-at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:577)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
-at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
-at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
-at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
-at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
-at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-at org.testng.TestRunner.privateRun(TestRunner.java:848)
-at org.testng.TestRunner.run(TestRunner.java:621)
-at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
-at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
-at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
-at org.testng.SuiteRunner.run(SuiteRunner.java:336)
-at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-at org.testng.TestNG.runSuitesSequentially(TestNG.java:1280)
-at org.testng.TestNG.runSuitesLocally(TestNG.java:1200)
-at org.testng.TestNG.runSuites(TestNG.java:1114)
-at org.testng.TestNG.run(TestNG.java:1082)
-at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-]]>
-            </full-stacktrace>
-          </exception> <!-- org.openqa.selenium.TimeoutException -->
+        </test-method> <!-- setUp -->
+        <test-method signature="testChonSo_Invalid()[pri:0, instance:com.sudoku.SudokuDataTest@7f0eb4b4]" started-at="2026-03-03T12:01:15 ICT" name="testChonSo_Invalid" description="TC09: chonSo - số không hợp lệ" finished-at="2026-03-03T12:01:15 ICT" duration-ms="12" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- goToLogin -->
-        <test-method signature="testEmptyPhone()[pri:0, instance:com.sudoku.selenium.DienmayxanhLoginTest@7e6f74c]" started-at="2026-02-28T23:47:23 ICT" name="testEmptyPhone" description="TC04: SĐT trống - cảnh báo nhập SĐT" finished-at="2026-02-28T23:47:23 ICT" duration-ms="0" status="SKIP">
-          <exception class="org.openqa.selenium.TimeoutException">
-            <message>
-              <![CDATA[Expected condition failed: waiting for element to be clickable: By.cssSelector: .header-account a.ico-account (tried for 15 second(s) with 500 milliseconds interval)
-Build info: version: '4.16.1', revision: '9b4c83354e'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.117, chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b..., userDataDir: C:\Users\FPTSHO~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62889}, goog:processID: 12056, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62889/devtoo..., se:cdpVersion: 145.0.7632.117, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: abd25dec3bd1cfa24acfee286b5b9d8a]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.cssSelector: .header-account a.ico-account (tried for 15 second(s) with 500 milliseconds interval)
-Build info: version: '4.16.1', revision: '9b4c83354e'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.117, chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b..., userDataDir: C:\Users\FPTSHO~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62889}, goog:processID: 12056, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62889/devtoo..., se:cdpVersion: 145.0.7632.117, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: abd25dec3bd1cfa24acfee286b5b9d8a
-at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
-at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:229)
-at com.sudoku.selenium.BasePage.click(BasePage.java:28)
-at com.sudoku.selenium.LoginPage.clickDangNhap(LoginPage.java:20)
-at com.sudoku.selenium.DienmayxanhLoginTest.goToLogin(DienmayxanhLoginTest.java:12)
-at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-at java.base/java.lang.reflect.Method.invoke(Method.java:580)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:69)
-at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:390)
-at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:325)
-at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:810)
-at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:577)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
-at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
-at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
-at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
-at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
-at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-at org.testng.TestRunner.privateRun(TestRunner.java:848)
-at org.testng.TestRunner.run(TestRunner.java:621)
-at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
-at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
-at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
-at org.testng.SuiteRunner.run(SuiteRunner.java:336)
-at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-at org.testng.TestNG.runSuitesSequentially(TestNG.java:1280)
-at org.testng.TestNG.runSuitesLocally(TestNG.java:1200)
-at org.testng.TestNG.runSuites(TestNG.java:1114)
-at org.testng.TestNG.run(TestNG.java:1082)
-at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-]]>
-            </full-stacktrace>
-          </exception> <!-- org.openqa.selenium.TimeoutException -->
+        </test-method> <!-- testChonSo_Invalid -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.sudoku.SudokuDataTest@7f0eb4b4]" started-at="2026-03-03T12:01:15 ICT" name="setUp" finished-at="2026-03-03T12:01:15 ICT" duration-ms="1" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- testEmptyPhone -->
-        <test-method is-config="true" signature="goToLogin()[pri:0, instance:com.sudoku.selenium.DienmayxanhLoginTest@7e6f74c]" started-at="2026-02-28T23:47:23 ICT" name="goToLogin" finished-at="2026-02-28T23:47:23 ICT" duration-ms="0" status="SKIP">
+        </test-method> <!-- setUp -->
+        <test-method signature="testChonSo_Valid()[pri:0, instance:com.sudoku.SudokuDataTest@7f0eb4b4]" started-at="2026-03-03T12:01:15 ICT" name="testChonSo_Valid" description="TC08: chonSo - số hợp lệ 1-9" finished-at="2026-03-03T12:01:15 ICT" duration-ms="1" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- goToLogin -->
-        <test-method signature="testPhoneWithLetters()[pri:0, instance:com.sudoku.selenium.DienmayxanhLoginTest@7e6f74c]" started-at="2026-02-28T23:47:23 ICT" name="testPhoneWithLetters" description="TC03: SĐT chứa chữ - báo lỗi định dạng" finished-at="2026-02-28T23:47:23 ICT" duration-ms="0" status="SKIP">
-          <exception class="org.openqa.selenium.TimeoutException">
-            <message>
-              <![CDATA[Expected condition failed: waiting for element to be clickable: By.cssSelector: .header-account a.ico-account (tried for 15 second(s) with 500 milliseconds interval)
-Build info: version: '4.16.1', revision: '9b4c83354e'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.117, chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b..., userDataDir: C:\Users\FPTSHO~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62889}, goog:processID: 12056, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62889/devtoo..., se:cdpVersion: 145.0.7632.117, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: abd25dec3bd1cfa24acfee286b5b9d8a]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.cssSelector: .header-account a.ico-account (tried for 15 second(s) with 500 milliseconds interval)
-Build info: version: '4.16.1', revision: '9b4c83354e'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.117, chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b..., userDataDir: C:\Users\FPTSHO~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62889}, goog:processID: 12056, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62889/devtoo..., se:cdpVersion: 145.0.7632.117, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: abd25dec3bd1cfa24acfee286b5b9d8a
-at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
-at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:229)
-at com.sudoku.selenium.BasePage.click(BasePage.java:28)
-at com.sudoku.selenium.LoginPage.clickDangNhap(LoginPage.java:20)
-at com.sudoku.selenium.DienmayxanhLoginTest.goToLogin(DienmayxanhLoginTest.java:12)
-at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-at java.base/java.lang.reflect.Method.invoke(Method.java:580)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:69)
-at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:390)
-at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:325)
-at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:810)
-at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:577)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
-at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
-at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
-at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
-at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
-at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-at org.testng.TestRunner.privateRun(TestRunner.java:848)
-at org.testng.TestRunner.run(TestRunner.java:621)
-at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
-at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
-at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
-at org.testng.SuiteRunner.run(SuiteRunner.java:336)
-at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-at org.testng.TestNG.runSuitesSequentially(TestNG.java:1280)
-at org.testng.TestNG.runSuitesLocally(TestNG.java:1200)
-at org.testng.TestNG.runSuites(TestNG.java:1114)
-at org.testng.TestNG.run(TestNG.java:1082)
-at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-]]>
-            </full-stacktrace>
-          </exception> <!-- org.openqa.selenium.TimeoutException -->
+        </test-method> <!-- testChonSo_Valid -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.sudoku.SudokuDataTest@7f0eb4b4]" started-at="2026-03-03T12:01:15 ICT" name="setUp" finished-at="2026-03-03T12:01:15 ICT" duration-ms="1" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- testPhoneWithLetters -->
-        <test-method is-config="true" signature="goToLogin()[pri:0, instance:com.sudoku.selenium.DienmayxanhLoginTest@7e6f74c]" started-at="2026-02-28T23:47:23 ICT" name="goToLogin" finished-at="2026-02-28T23:47:23 ICT" duration-ms="0" status="SKIP">
+        </test-method> <!-- setUp -->
+        <test-method signature="testDienSo_CellNotEmpty()[pri:0, instance:com.sudoku.SudokuDataTest@7f0eb4b4]" started-at="2026-03-03T12:01:15 ICT" name="testDienSo_CellNotEmpty" description="TC11: dienSo - ô đã có số" finished-at="2026-03-03T12:01:15 ICT" duration-ms="1" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- goToLogin -->
-        <test-method signature="testShortPhone()[pri:0, instance:com.sudoku.selenium.DienmayxanhLoginTest@7e6f74c]" started-at="2026-02-28T23:47:23 ICT" name="testShortPhone" description="TC02: SĐT ngắn - báo lỗi không hợp lệ" finished-at="2026-02-28T23:47:23 ICT" duration-ms="0" status="SKIP">
-          <exception class="org.openqa.selenium.TimeoutException">
-            <message>
-              <![CDATA[Expected condition failed: waiting for element to be clickable: By.cssSelector: .header-account a.ico-account (tried for 15 second(s) with 500 milliseconds interval)
-Build info: version: '4.16.1', revision: '9b4c83354e'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.117, chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b..., userDataDir: C:\Users\FPTSHO~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62889}, goog:processID: 12056, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62889/devtoo..., se:cdpVersion: 145.0.7632.117, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: abd25dec3bd1cfa24acfee286b5b9d8a]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.cssSelector: .header-account a.ico-account (tried for 15 second(s) with 500 milliseconds interval)
-Build info: version: '4.16.1', revision: '9b4c83354e'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.117, chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b..., userDataDir: C:\Users\FPTSHO~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62889}, goog:processID: 12056, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62889/devtoo..., se:cdpVersion: 145.0.7632.117, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: abd25dec3bd1cfa24acfee286b5b9d8a
-at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
-at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:229)
-at com.sudoku.selenium.BasePage.click(BasePage.java:28)
-at com.sudoku.selenium.LoginPage.clickDangNhap(LoginPage.java:20)
-at com.sudoku.selenium.DienmayxanhLoginTest.goToLogin(DienmayxanhLoginTest.java:12)
-at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-at java.base/java.lang.reflect.Method.invoke(Method.java:580)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:69)
-at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:390)
-at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:325)
-at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:810)
-at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:577)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
-at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
-at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
-at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
-at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
-at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-at org.testng.TestRunner.privateRun(TestRunner.java:848)
-at org.testng.TestRunner.run(TestRunner.java:621)
-at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
-at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
-at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
-at org.testng.SuiteRunner.run(SuiteRunner.java:336)
-at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-at org.testng.TestNG.runSuitesSequentially(TestNG.java:1280)
-at org.testng.TestNG.runSuitesLocally(TestNG.java:1200)
-at org.testng.TestNG.runSuites(TestNG.java:1114)
-at org.testng.TestNG.run(TestNG.java:1082)
-at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-]]>
-            </full-stacktrace>
-          </exception> <!-- org.openqa.selenium.TimeoutException -->
+        </test-method> <!-- testDienSo_CellNotEmpty -->
+        <test-method signature="testDienSo_Success()[pri:0, instance:com.sudoku.SudokuDataTest@7f0eb4b4]" started-at="2026-03-03T12:01:15 ICT" name="testDienSo_Success" description="TC10: dienSo - điền vào ô trống hợp lệ" finished-at="2026-03-03T12:01:15 ICT" duration-ms="2" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- testShortPhone -->
-        <test-method is-config="true" signature="goToLogin()[pri:0, instance:com.sudoku.selenium.DienmayxanhLoginTest@7e6f74c]" started-at="2026-02-28T23:47:23 ICT" name="goToLogin" finished-at="2026-02-28T23:47:23 ICT" duration-ms="0" status="SKIP">
+        </test-method> <!-- testDienSo_Success -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.sudoku.SudokuDataTest@7f0eb4b4]" started-at="2026-03-03T12:01:15 ICT" name="setUp" finished-at="2026-03-03T12:01:15 ICT" duration-ms="0" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- goToLogin -->
-        <test-method signature="testSpecialCharPhone()[pri:0, instance:com.sudoku.selenium.DienmayxanhLoginTest@7e6f74c]" started-at="2026-02-28T23:47:23 ICT" name="testSpecialCharPhone" description="TC05: SĐT ký tự đặc biệt - không cho tiếp tục" finished-at="2026-02-28T23:47:23 ICT" duration-ms="0" status="SKIP">
-          <exception class="org.openqa.selenium.TimeoutException">
-            <message>
-              <![CDATA[Expected condition failed: waiting for element to be clickable: By.cssSelector: .header-account a.ico-account (tried for 15 second(s) with 500 milliseconds interval)
-Build info: version: '4.16.1', revision: '9b4c83354e'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.117, chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b..., userDataDir: C:\Users\FPTSHO~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62889}, goog:processID: 12056, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62889/devtoo..., se:cdpVersion: 145.0.7632.117, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: abd25dec3bd1cfa24acfee286b5b9d8a]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.cssSelector: .header-account a.ico-account (tried for 15 second(s) with 500 milliseconds interval)
-Build info: version: '4.16.1', revision: '9b4c83354e'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.117, chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b..., userDataDir: C:\Users\FPTSHO~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62889}, goog:processID: 12056, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62889/devtoo..., se:cdpVersion: 145.0.7632.117, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: abd25dec3bd1cfa24acfee286b5b9d8a
-at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
-at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:229)
-at com.sudoku.selenium.BasePage.click(BasePage.java:28)
-at com.sudoku.selenium.LoginPage.clickDangNhap(LoginPage.java:20)
-at com.sudoku.selenium.DienmayxanhLoginTest.goToLogin(DienmayxanhLoginTest.java:12)
-at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-at java.base/java.lang.reflect.Method.invoke(Method.java:580)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:69)
-at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:390)
-at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:325)
-at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:810)
-at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:577)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
-at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
-at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
-at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
-at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
-at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-at org.testng.TestRunner.privateRun(TestRunner.java:848)
-at org.testng.TestRunner.run(TestRunner.java:621)
-at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
-at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
-at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
-at org.testng.SuiteRunner.run(SuiteRunner.java:336)
-at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-at org.testng.TestNG.runSuitesSequentially(TestNG.java:1280)
-at org.testng.TestNG.runSuitesLocally(TestNG.java:1200)
-at org.testng.TestNG.runSuites(TestNG.java:1114)
-at org.testng.TestNG.run(TestNG.java:1082)
-at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-]]>
-            </full-stacktrace>
-          </exception> <!-- org.openqa.selenium.TimeoutException -->
+        </test-method> <!-- setUp -->
+        <test-method signature="testDienSo_TrungHang()[pri:0, instance:com.sudoku.SudokuDataTest@7f0eb4b4]" started-at="2026-03-03T12:01:15 ICT" name="testDienSo_TrungHang" description="TC12: dienSo - trùng hàng" finished-at="2026-03-03T12:01:15 ICT" duration-ms="1" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- testSpecialCharPhone -->
-        <test-method signature="testValidPhone()[pri:0, instance:com.sudoku.selenium.DienmayxanhLoginTest@7e6f74c]" started-at="2026-02-28T23:47:24 ICT" name="testValidPhone" description="TC01: SĐT hợp lệ - chuyển sang màn OTP" finished-at="2026-02-28T23:47:24 ICT" duration-ms="1" status="SKIP">
-          <exception class="org.openqa.selenium.TimeoutException">
-            <message>
-              <![CDATA[Expected condition failed: waiting for element to be clickable: By.cssSelector: .header-account a.ico-account (tried for 15 second(s) with 500 milliseconds interval)
-Build info: version: '4.16.1', revision: '9b4c83354e'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.117, chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b..., userDataDir: C:\Users\FPTSHO~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62889}, goog:processID: 12056, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62889/devtoo..., se:cdpVersion: 145.0.7632.117, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: abd25dec3bd1cfa24acfee286b5b9d8a]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.cssSelector: .header-account a.ico-account (tried for 15 second(s) with 500 milliseconds interval)
-Build info: version: '4.16.1', revision: '9b4c83354e'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.117, chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b..., userDataDir: C:\Users\FPTSHO~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62889}, goog:processID: 12056, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62889/devtoo..., se:cdpVersion: 145.0.7632.117, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: abd25dec3bd1cfa24acfee286b5b9d8a
-at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
-at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:229)
-at com.sudoku.selenium.BasePage.click(BasePage.java:28)
-at com.sudoku.selenium.LoginPage.clickDangNhap(LoginPage.java:20)
-at com.sudoku.selenium.DienmayxanhLoginTest.goToLogin(DienmayxanhLoginTest.java:12)
-at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-at java.base/java.lang.reflect.Method.invoke(Method.java:580)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:69)
-at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:390)
-at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:325)
-at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:810)
-at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:577)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
-at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
-at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
-at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
-at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
-at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-at org.testng.TestRunner.privateRun(TestRunner.java:848)
-at org.testng.TestRunner.run(TestRunner.java:621)
-at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
-at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
-at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
-at org.testng.SuiteRunner.run(SuiteRunner.java:336)
-at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-at org.testng.TestNG.runSuitesSequentially(TestNG.java:1280)
-at org.testng.TestNG.runSuitesLocally(TestNG.java:1200)
-at org.testng.TestNG.runSuites(TestNG.java:1114)
-at org.testng.TestNG.run(TestNG.java:1082)
-at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-]]>
-            </full-stacktrace>
-          </exception> <!-- org.openqa.selenium.TimeoutException -->
+        </test-method> <!-- testDienSo_TrungHang -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.sudoku.SudokuDataTest@7f0eb4b4]" started-at="2026-03-03T12:01:15 ICT" name="setUp" finished-at="2026-03-03T12:01:15 ICT" duration-ms="0" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- testValidPhone -->
-        <test-method is-config="true" signature="goToLogin()[pri:0, instance:com.sudoku.selenium.DienmayxanhLoginTest@7e6f74c]" started-at="2026-02-28T23:47:24 ICT" name="goToLogin" finished-at="2026-02-28T23:47:24 ICT" duration-ms="0" status="SKIP">
+        </test-method> <!-- setUp -->
+        <test-method signature="testUndo_AfterOneMove()[pri:0, instance:com.sudoku.SudokuDataTest@7f0eb4b4]" started-at="2026-03-03T12:01:15 ICT" name="testUndo_AfterOneMove" description="TC16: undo - sau 1 nước đi hợp lệ" finished-at="2026-03-03T12:01:15 ICT" duration-ms="2" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- goToLogin -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.sudoku.selenium.DienmayxanhLoginTest@7e6f74c]" started-at="2026-02-28T23:47:24 ICT" name="tearDown" finished-at="2026-02-28T23:47:24 ICT" duration-ms="0" status="SKIP">
+        </test-method> <!-- testUndo_AfterOneMove -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.sudoku.SudokuDataTest@7f0eb4b4]" started-at="2026-03-03T12:01:15 ICT" name="setUp" finished-at="2026-03-03T12:01:15 ICT" duration-ms="0" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- tearDown -->
-      </class> <!-- com.sudoku.selenium.DienmayxanhLoginTest -->
-    </test> <!-- Default test -->
-  </suite> <!-- Default suite -->
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.sudoku.SudokuDataTest@7f0eb4b4]" started-at="2026-03-03T12:01:15 ICT" name="setUp" finished-at="2026-03-03T12:01:15 ICT" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testUndo_EmptyStack()[pri:0, instance:com.sudoku.SudokuDataTest@7f0eb4b4]" started-at="2026-03-03T12:01:15 ICT" name="testUndo_EmptyStack" description="TC15: undo - stack rỗng" finished-at="2026-03-03T12:01:15 ICT" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testUndo_EmptyStack -->
+      </class> <!-- com.sudoku.SudokuDataTest -->
+    </test> <!-- Unit Tests - Data -->
+    <test started-at="2026-03-03T12:01:15 ICT" name="Unit Tests - Validator" finished-at="2026-03-03T12:01:15 ICT" duration-ms="1">
+    </test> <!-- Unit Tests - Validator -->
+    <test started-at="2026-03-03T12:01:15 ICT" name="Unit Tests - Game" finished-at="2026-03-03T12:01:15 ICT" duration-ms="25">
+      <class name="com.sudoku.SudokuGameTest">
+        <test-method signature="testChonSo_Invalid()[pri:0, instance:com.sudoku.SudokuGameTest@7e6f74c]" started-at="2026-03-03T12:01:15 ICT" name="testChonSo_Invalid" description="TC09: chonSo - số không hợp lệ" finished-at="2026-03-03T12:01:15 ICT" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testChonSo_Invalid -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.sudoku.SudokuGameTest@7e6f74c]" started-at="2026-03-03T12:01:15 ICT" name="setUp" finished-at="2026-03-03T12:01:15 ICT" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.sudoku.SudokuGameTest@7e6f74c]" started-at="2026-03-03T12:01:15 ICT" name="setUp" finished-at="2026-03-03T12:01:15 ICT" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testChonSo_Valid()[pri:0, instance:com.sudoku.SudokuGameTest@7e6f74c]" started-at="2026-03-03T12:01:15 ICT" name="testChonSo_Valid" description="TC08: chonSo - số hợp lệ 1-9" finished-at="2026-03-03T12:01:15 ICT" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testChonSo_Valid -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.sudoku.SudokuGameTest@7e6f74c]" started-at="2026-03-03T12:01:15 ICT" name="setUp" finished-at="2026-03-03T12:01:15 ICT" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testDienSo_CellNotEmpty()[pri:0, instance:com.sudoku.SudokuGameTest@7e6f74c]" started-at="2026-03-03T12:01:15 ICT" name="testDienSo_CellNotEmpty" description="TC11: dienSo - ô đã có số" finished-at="2026-03-03T12:01:15 ICT" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDienSo_CellNotEmpty -->
+        <test-method signature="testDienSo_Success()[pri:0, instance:com.sudoku.SudokuGameTest@7e6f74c]" started-at="2026-03-03T12:01:15 ICT" name="testDienSo_Success" description="TC10: dienSo - điền vào ô trống hợp lệ" finished-at="2026-03-03T12:01:15 ICT" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDienSo_Success -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.sudoku.SudokuGameTest@7e6f74c]" started-at="2026-03-03T12:01:15 ICT" name="setUp" finished-at="2026-03-03T12:01:15 ICT" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.sudoku.SudokuGameTest@7e6f74c]" started-at="2026-03-03T12:01:15 ICT" name="setUp" finished-at="2026-03-03T12:01:15 ICT" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testDienSo_TrungHang()[pri:0, instance:com.sudoku.SudokuGameTest@7e6f74c]" started-at="2026-03-03T12:01:15 ICT" name="testDienSo_TrungHang" description="TC12: dienSo - trùng hàng" finished-at="2026-03-03T12:01:15 ICT" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDienSo_TrungHang -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.sudoku.SudokuGameTest@7e6f74c]" started-at="2026-03-03T12:01:15 ICT" name="setUp" finished-at="2026-03-03T12:01:15 ICT" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testUndo_AfterOneMove()[pri:0, instance:com.sudoku.SudokuGameTest@7e6f74c]" started-at="2026-03-03T12:01:15 ICT" name="testUndo_AfterOneMove" description="TC16: undo - sau 1 nước đi hợp lệ" finished-at="2026-03-03T12:01:15 ICT" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testUndo_AfterOneMove -->
+        <test-method signature="testUndo_EmptyStack()[pri:0, instance:com.sudoku.SudokuGameTest@7e6f74c]" started-at="2026-03-03T12:01:15 ICT" name="testUndo_EmptyStack" description="TC15: undo - stack rỗng" finished-at="2026-03-03T12:01:15 ICT" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testUndo_EmptyStack -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.sudoku.SudokuGameTest@7e6f74c]" started-at="2026-03-03T12:01:15 ICT" name="setUp" finished-at="2026-03-03T12:01:15 ICT" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+      </class> <!-- com.sudoku.SudokuGameTest -->
+    </test> <!-- Unit Tests - Game -->
+    <test started-at="2026-03-03T12:01:15 ICT" name="Unit Tests - Generator" finished-at="2026-03-03T12:01:15 ICT" duration-ms="14">
+      <class name="com.sudoku.SudokuGeneratorTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.sudoku.SudokuGeneratorTest@6989da5e]" started-at="2026-03-03T12:01:15 ICT" name="setUp" finished-at="2026-03-03T12:01:15 ICT" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testCountEmpty_FullBoard()[pri:0, instance:com.sudoku.SudokuGeneratorTest@6989da5e]" started-at="2026-03-03T12:01:15 ICT" name="testCountEmpty_FullBoard" description="TC: countEmpty khi bàn đầy" finished-at="2026-03-03T12:01:15 ICT" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCountEmpty_FullBoard -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.sudoku.SudokuGeneratorTest@6989da5e]" started-at="2026-03-03T12:01:15 ICT" name="setUp" finished-at="2026-03-03T12:01:15 ICT" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testXoaBot_40()[pri:0, instance:com.sudoku.SudokuGeneratorTest@6989da5e]" started-at="2026-03-03T12:01:15 ICT" name="testXoaBot_40" description="TC18: xoaBot - xóa đúng 40 ô" finished-at="2026-03-03T12:01:15 ICT" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testXoaBot_40 -->
+        <test-method signature="testXoaBot_5()[pri:0, instance:com.sudoku.SudokuGeneratorTest@6989da5e]" started-at="2026-03-03T12:01:15 ICT" name="testXoaBot_5" description="TC17: xoaBot - xóa đúng 5 ô" finished-at="2026-03-03T12:01:15 ICT" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testXoaBot_5 -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.sudoku.SudokuGeneratorTest@6989da5e]" started-at="2026-03-03T12:01:15 ICT" name="setUp" finished-at="2026-03-03T12:01:15 ICT" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+      </class> <!-- com.sudoku.SudokuGeneratorTest -->
+    </test> <!-- Unit Tests - Generator -->
+    <test started-at="2026-03-03T12:01:15 ICT" name="Unit Tests - Utils" finished-at="2026-03-03T12:01:15 ICT" duration-ms="23">
+      <class name="com.sudoku.SudokuUtilsTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.sudoku.SudokuUtilsTest@477b4cdf]" started-at="2026-03-03T12:01:15 ICT" name="setUp" finished-at="2026-03-03T12:01:15 ICT" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testIsComplete_False()[pri:0, instance:com.sudoku.SudokuUtilsTest@477b4cdf]" started-at="2026-03-03T12:01:15 ICT" name="testIsComplete_False" description="TC20: isComplete - có ô = 0" finished-at="2026-03-03T12:01:15 ICT" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testIsComplete_False -->
+        <test-method signature="testIsComplete_True()[pri:0, instance:com.sudoku.SudokuUtilsTest@477b4cdf]" started-at="2026-03-03T12:01:15 ICT" name="testIsComplete_True" description="TC19: isComplete - bàn cờ hoàn chỉnh" finished-at="2026-03-03T12:01:15 ICT" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testIsComplete_True -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.sudoku.SudokuUtilsTest@477b4cdf]" started-at="2026-03-03T12:01:15 ICT" name="setUp" finished-at="2026-03-03T12:01:15 ICT" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testIsValidCoord_False()[pri:0, instance:com.sudoku.SudokuUtilsTest@477b4cdf]" started-at="2026-03-03T12:01:15 ICT" name="testIsValidCoord_False" description="TC22: isValidCoord - tọa độ không hợp lệ" finished-at="2026-03-03T12:01:15 ICT" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testIsValidCoord_False -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.sudoku.SudokuUtilsTest@477b4cdf]" started-at="2026-03-03T12:01:15 ICT" name="setUp" finished-at="2026-03-03T12:01:15 ICT" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testIsValidCoord_True()[pri:0, instance:com.sudoku.SudokuUtilsTest@477b4cdf]" started-at="2026-03-03T12:01:15 ICT" name="testIsValidCoord_True" description="TC21: isValidCoord - tọa độ hợp lệ" finished-at="2026-03-03T12:01:15 ICT" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testIsValidCoord_True -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.sudoku.SudokuUtilsTest@477b4cdf]" started-at="2026-03-03T12:01:15 ICT" name="setUp" finished-at="2026-03-03T12:01:15 ICT" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testIsValidValue_False()[pri:0, instance:com.sudoku.SudokuUtilsTest@477b4cdf]" started-at="2026-03-03T12:01:15 ICT" name="testIsValidValue_False" description="TC24: isValidValue - ngoài phạm vi" finished-at="2026-03-03T12:01:15 ICT" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testIsValidValue_False -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.sudoku.SudokuUtilsTest@477b4cdf]" started-at="2026-03-03T12:01:15 ICT" name="setUp" finished-at="2026-03-03T12:01:15 ICT" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testIsValidValue_True()[pri:0, instance:com.sudoku.SudokuUtilsTest@477b4cdf]" started-at="2026-03-03T12:01:15 ICT" name="testIsValidValue_True" description="TC23: isValidValue - 1-9" finished-at="2026-03-03T12:01:15 ICT" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testIsValidValue_True -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.sudoku.SudokuUtilsTest@477b4cdf]" started-at="2026-03-03T12:01:15 ICT" name="setUp" finished-at="2026-03-03T12:01:15 ICT" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+      </class> <!-- com.sudoku.SudokuUtilsTest -->
+    </test> <!-- Unit Tests - Utils -->
+  </suite> <!-- SudokuTestSuite -->
 </testng-results>
